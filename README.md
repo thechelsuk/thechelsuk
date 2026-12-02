@@ -48,14 +48,14 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-01](https://thechels.uk/2026-12-01-daily-rundown) - 2026-12-01
+- [Micro - Girl, you have no faith in medicine.](https://thechels.uk/girl-you-have-no-faith-in-medicine) - 2026-12-01
 - [Daily - Daily Rundown for 2026-11-30](https://thechels.uk/2026-11-30-daily-rundown) - 2026-11-30
 - [Daily - Daily Rundown for 2026-11-29](https://thechels.uk/2026-11-29-daily-rundown) - 2026-11-29
 - [Release - OPMLMan Version v202701.2](https://thechels.uk/opmlman-release-e9742b474f8c) - 2026-11-29
 - [Release - Opiuml Version v202701.10](https://thechels.uk/opiuml-release-8765f26a2929) - 2026-11-29
 - [Daily - Daily Rundown for 2026-11-28](https://thechels.uk/2026-11-28-daily-rundown) - 2026-11-28
 - [Daily - Daily Rundown for 2026-11-27](https://thechels.uk/2026-11-27-daily-rundown) - 2026-11-27
-- [Daily - Daily Rundown for 2026-11-26](https://thechels.uk/2026-11-26-daily-rundown) - 2026-11-26
-- [Release - Hiyd - Chrome Extension for Linked/Quote capture Version v2.0.4](https://thechels.uk/hiyd-chrome-extension-for-linked-quote-capture-release-a40af819e564) - 2026-11-25
 <!-- blog ends -->
 
 ## Offers
