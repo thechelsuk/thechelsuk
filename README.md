@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-06](https://thechels.uk/2026-12-06-daily-rundown) - 2026-12-06
 - [Blog - WeakNotes 2026-12-05](https://thechels.uk/weaknotes-2026-12-05) - 2026-12-05
 - [Daily - Daily Rundown for 2026-12-05](https://thechels.uk/2026-12-05-daily-rundown) - 2026-12-05
 - [Daily - Daily Rundown for 2026-12-04](https://thechels.uk/2026-12-04-daily-rundown) - 2026-12-04
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Daily - Daily Rundown for 2026-12-03](https://thechels.uk/2026-12-03-daily-rundown) - 2026-12-03
 - [Blog - The RK N80, and Why the M87 Might be Next](https://thechels.uk/keyboard-review-n80-m87) - 2026-12-03
 - [Daily - Daily Rundown for 2026-12-01](https://thechels.uk/2026-12-01-daily-rundown) - 2026-12-01
-- [Micro - Girl, you have no faith in medicine.](https://thechels.uk/girl-you-have-no-faith-in-medicine) - 2026-12-01
 <!-- blog ends -->
 
 ## Offers
