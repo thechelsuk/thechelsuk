@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-07](https://thechels.uk/2026-12-07-daily-rundown) - 2026-12-07
 - [Daily - Daily Rundown for 2026-12-06](https://thechels.uk/2026-12-06-daily-rundown) - 2026-12-06
 - [Blog - WeakNotes 2026-12-05](https://thechels.uk/weaknotes-2026-12-05) - 2026-12-05
 - [Daily - Daily Rundown for 2026-12-05](https://thechels.uk/2026-12-05-daily-rundown) - 2026-12-05
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Linked - Joint statement on transition to post-quantum cryptography](https://thechels.uk/joint-statement-on-transition-to-post-quantum-cryptography-anthropic) - 2026-12-04
 - [Daily - Daily Rundown for 2026-12-03](https://thechels.uk/2026-12-03-daily-rundown) - 2026-12-03
 - [Blog - The RK N80, and Why the M87 Might be Next](https://thechels.uk/keyboard-review-n80-m87) - 2026-12-03
-- [Daily - Daily Rundown for 2026-12-01](https://thechels.uk/2026-12-01-daily-rundown) - 2026-12-01
 <!-- blog ends -->
 
 ## Offers
