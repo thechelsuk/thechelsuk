@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-14](https://thechels.uk/2026-12-14-daily-rundown) - 2026-12-14
 - [Daily - Daily Rundown for 2026-12-13](https://thechels.uk/2026-12-13-daily-rundown) - 2026-12-13
 - [Daily - Daily Rundown for 2026-12-12](https://thechels.uk/2026-12-12-daily-rundown) - 2026-12-12
 - [Daily - Daily Rundown for 2026-12-11](https://thechels.uk/2026-12-11-daily-rundown) - 2026-12-11
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Release - ShortKeys Version v202701.4](https://thechels.uk/shortkeys-release-3b8b988a8ace) - 2026-12-10
 - [Video - Shortkeys out now with improved keyboard](https://thechels.uk/video-shortkeys-out-now-with-improved-keyboard-602fe29a) - 2026-12-10
 - [Daily - Daily Rundown for 2026-12-09](https://thechels.uk/2026-12-09-daily-rundown) - 2026-12-09
-- [Film Review - Furiosa: A Mad Max Saga](https://thechels.uk/films) - 2026-12-09
 <!-- blog ends -->
 
 ## Offers
