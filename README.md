@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-26](https://thechels.uk/2026-12-26-daily-rundown) - 2026-12-26
 - [Daily - Daily Rundown for 2026-12-25](https://thechels.uk/2026-12-25-daily-rundown) - 2026-12-25
 - [Mixtape - Monthly Mixtape - Dec 2026](https://thechels.uk/music-mixtape-dec-2026) - 2026-12-24
 - [Daily - Daily Rundown for 2026-12-24](https://thechels.uk/2026-12-24-daily-rundown) - 2026-12-24
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Daily - Daily Rundown for 2026-12-23](https://thechels.uk/2026-12-23-daily-rundown) - 2026-12-23
 - [Daily - Daily Rundown for 2026-12-22](https://thechels.uk/2026-12-22-daily-rundown) - 2026-12-22
 - [Video - Hiyd new and improved](https://thechels.uk/video-hiyd-new-and-improved-cc416760) - 2026-12-22
-- [Video - New affirmations or image added to daily view](https://thechels.uk/video-new-affirmations-or-image-added-to-daily-view-4644d893) - 2026-12-22
 <!-- blog ends -->
 
 ## Offers
