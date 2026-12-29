@@ -49,13 +49,13 @@ Has a track record of increasing team morale and motivation through a holistic p
 
 <!-- blog starts -->
 - [Daily - Daily Rundown for 2026-12-29](https://thechels.uk/2026-12-29-daily-rundown) - 2026-12-29
+- [Film Review - Heartland](https://thechels.uk/films) - 2026-12-29
+- [Film Review - The Gallerist](https://thechels.uk/films) - 2026-12-29
+- [Video - “Improve your decision making”: what your manager really means](https://thechels.uk/video-improve-your-decision-making-what-your-manager-really-means-a78687c8) - 2026-12-29
+- [Video - “More leadership”: what your manager really means](https://thechels.uk/video-more-leadership-what-your-manager-really-means-817d4db5) - 2026-12-29
+- [Video - “You need more visibility”: what your manager really means](https://thechels.uk/video-you-need-more-visibility-what-your-manager-really-means-0875b59f) - 2026-12-29
 - [Daily - Daily Rundown for 2026-12-28](https://thechels.uk/2026-12-28-daily-rundown) - 2026-12-28
 - [Release - EngMan Version v202701.5](https://thechels.uk/engman-release-ab616c99ddf4) - 2026-12-28
-- [Release - Lansdown Foundry Version v202701.5](https://thechels.uk/lansdown-foundry-release-b190257d34ff) - 2026-12-28
-- [Release - Mltply Version v202701.6](https://thechels.uk/mltply-release-24671ff9b804) - 2026-12-28
-- [Release - Nuchronic Version v202701.5](https://thechels.uk/nuchronic-release-1f87a22e435f) - 2026-12-28
-- [Release - Opiuml Version v202701.11](https://thechels.uk/opiuml-release-fcb1305ff19a) - 2026-12-28
-- [Release - Unsettled Version v202701.6](https://thechels.uk/unsettled-release-e391e119bea3) - 2026-12-28
 <!-- blog ends -->
 
 ## Offers
