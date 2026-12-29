@@ -49,13 +49,13 @@ Has a track record of increasing team morale and motivation through a holistic p
 
 <!-- blog starts -->
 - [Daily - Daily Rundown for 2026-12-28](https://thechels.uk/2026-12-28-daily-rundown) - 2026-12-28
-- [Daily - Daily Rundown for 2026-12-27](https://thechels.uk/2026-12-27-daily-rundown) - 2026-12-27
-- [Daily - Daily Rundown for 2026-12-26](https://thechels.uk/2026-12-26-daily-rundown) - 2026-12-26
-- [Daily - Daily Rundown for 2026-12-25](https://thechels.uk/2026-12-25-daily-rundown) - 2026-12-25
-- [Mixtape - Monthly Mixtape - Dec 2026](https://thechels.uk/music-mixtape-dec-2026) - 2026-12-24
-- [Daily - Daily Rundown for 2026-12-24](https://thechels.uk/2026-12-24-daily-rundown) - 2026-12-24
-- [Film Review - The Further Mis-Adventures of Cliff Booth](https://thechels.uk/films) - 2026-12-24
-- [Daily - Daily Rundown for 2026-12-23](https://thechels.uk/2026-12-23-daily-rundown) - 2026-12-23
+- [Release - EngMan Version v202701.5](https://thechels.uk/engman-release-ab616c99ddf4) - 2026-12-28
+- [Release - Lansdown Foundry Version v202701.5](https://thechels.uk/lansdown-foundry-release-b190257d34ff) - 2026-12-28
+- [Release - Mltply Version v202701.6](https://thechels.uk/mltply-release-24671ff9b804) - 2026-12-28
+- [Release - Nuchronic Version v202701.5](https://thechels.uk/nuchronic-release-1f87a22e435f) - 2026-12-28
+- [Release - Opiuml Version v202701.11](https://thechels.uk/opiuml-release-fcb1305ff19a) - 2026-12-28
+- [Release - Unsettled Version v202701.6](https://thechels.uk/unsettled-release-e391e119bea3) - 2026-12-28
+- [Release - ShortKeys Version v202701.6](https://thechels.uk/shortkeys-release-d31f66e8c924) - 2026-12-28
 <!-- blog ends -->
 
 ## Offers
