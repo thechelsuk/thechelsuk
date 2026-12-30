@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Film Review - Novocaine](https://thechels.uk/films) - 2026-12-30
 - [Daily - Daily Rundown for 2026-12-29](https://thechels.uk/2026-12-29-daily-rundown) - 2026-12-29
 - [Film Review - Heartland](https://thechels.uk/films) - 2026-12-29
 - [Film Review - The Gallerist](https://thechels.uk/films) - 2026-12-29
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Video - “More leadership”: what your manager really means](https://thechels.uk/video-more-leadership-what-your-manager-really-means-817d4db5) - 2026-12-29
 - [Video - “You need more visibility”: what your manager really means](https://thechels.uk/video-you-need-more-visibility-what-your-manager-really-means-0875b59f) - 2026-12-29
 - [Daily - Daily Rundown for 2026-12-28](https://thechels.uk/2026-12-28-daily-rundown) - 2026-12-28
-- [Release - EngMan Version v202701.5](https://thechels.uk/engman-release-ab616c99ddf4) - 2026-12-28
 <!-- blog ends -->
 
 ## Offers
