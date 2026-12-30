@@ -48,14 +48,14 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Blog - Financial independence in the age of AI](https://thechels.uk/financial-independence-in-the-age-of-ai) - 2026-12-30
+- [Blog - WeakNotes 2026-12-30](https://thechels.uk/weaknotes-2026-12-30) - 2026-12-30
+- [Daily - Daily Rundown for 2026-12-30](https://thechels.uk/2026-12-30-daily-rundown) - 2026-12-30
 - [Film Review - Novocaine](https://thechels.uk/films) - 2026-12-30
+- [Linked - Anthropic removes Claude app system scanner after privacy backlash](https://thechels.uk/anthropic-removes-claude-app-system-scanner-after-privacy-backlash) - 2026-12-30
 - [Daily - Daily Rundown for 2026-12-29](https://thechels.uk/2026-12-29-daily-rundown) - 2026-12-29
 - [Film Review - Heartland](https://thechels.uk/films) - 2026-12-29
 - [Film Review - The Gallerist](https://thechels.uk/films) - 2026-12-29
-- [Video - “Improve your decision making”: what your manager really means](https://thechels.uk/video-improve-your-decision-making-what-your-manager-really-means-a78687c8) - 2026-12-29
-- [Video - “More leadership”: what your manager really means](https://thechels.uk/video-more-leadership-what-your-manager-really-means-817d4db5) - 2026-12-29
-- [Video - “You need more visibility”: what your manager really means](https://thechels.uk/video-you-need-more-visibility-what-your-manager-really-means-0875b59f) - 2026-12-29
-- [Daily - Daily Rundown for 2026-12-28](https://thechels.uk/2026-12-28-daily-rundown) - 2026-12-28
 <!-- blog ends -->
 
 ## Offers
