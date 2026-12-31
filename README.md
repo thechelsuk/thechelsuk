@@ -48,6 +48,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2026-12-31](https://thechels.uk/2026-12-31-daily-rundown) - 2026-12-31
 - [Blog - Financial independence in the age of AI](https://thechels.uk/financial-independence-in-the-age-of-ai) - 2026-12-30
 - [Blog - WeakNotes 2026-12-30](https://thechels.uk/weaknotes-2026-12-30) - 2026-12-30
 - [Daily - Daily Rundown for 2026-12-30](https://thechels.uk/2026-12-30-daily-rundown) - 2026-12-30
@@ -55,7 +56,6 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [Linked - Anthropic removes Claude app system scanner after privacy backlash](https://thechels.uk/anthropic-removes-claude-app-system-scanner-after-privacy-backlash) - 2026-12-30
 - [Daily - Daily Rundown for 2026-12-29](https://thechels.uk/2026-12-29-daily-rundown) - 2026-12-29
 - [Film Review - Heartland](https://thechels.uk/films) - 2026-12-29
-- [Film Review - The Gallerist](https://thechels.uk/films) - 2026-12-29
 <!-- blog ends -->
 
 ## Offers
