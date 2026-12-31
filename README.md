@@ -49,13 +49,13 @@ Has a track record of increasing team morale and motivation through a holistic p
 
 <!-- blog starts -->
 - [Daily - Daily Rundown for 2026-12-31](https://thechels.uk/2026-12-31-daily-rundown) - 2026-12-31
-- [Blog - Financial independence in the age of AI](https://thechels.uk/financial-independence-in-the-age-of-ai) - 2026-12-30
-- [Blog - WeakNotes 2026-12-30](https://thechels.uk/weaknotes-2026-12-30) - 2026-12-30
-- [Daily - Daily Rundown for 2026-12-30](https://thechels.uk/2026-12-30-daily-rundown) - 2026-12-30
-- [Film Review - Novocaine](https://thechels.uk/films) - 2026-12-30
-- [Linked - Anthropic removes Claude app system scanner after privacy backlash](https://thechels.uk/anthropic-removes-claude-app-system-scanner-after-privacy-backlash) - 2026-12-30
-- [Daily - Daily Rundown for 2026-12-29](https://thechels.uk/2026-12-29-daily-rundown) - 2026-12-29
-- [Film Review - Heartland](https://thechels.uk/films) - 2026-12-29
+- [Film Review - The Watchers](https://thechels.uk/films) - 2026-12-31
+- [Video - 23 feeds, 7 problems. Watch them go](https://thechels.uk/video-23-feeds-7-problems-watch-them-go-855865e7) - 2026-12-31
+- [Video - Don't unsubscribe from that podcast. Do this instead](https://thechels.uk/video-dont-unsubscribe-from-that-podcast-do-this-instead-ac3fde3d) - 2026-12-31
+- [Video - How does he always reply so fast?](https://thechels.uk/video-how-does-he-always-reply-so-fast-46ab3de6) - 2026-12-31
+- [Video - The feed graveyard: the blogs and podcasts that went quiet](https://thechels.uk/video-the-feed-graveyard-the-blogs-and-podcasts-that-went-quiet-23469ec5) - 2026-12-31
+- [Video - Typing it vs ShortKeys: 48 seconds slower](https://thechels.uk/video-typing-it-vs-shortkeys-48-seconds-slower-d6b24232) - 2026-12-31
+- [Video - Watch this email disappear with one tap](https://thechels.uk/video-watch-this-email-disappear-with-one-tap-d643f04b) - 2026-12-31
 <!-- blog ends -->
 
 ## Offers
