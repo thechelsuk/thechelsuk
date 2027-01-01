@@ -49,14 +49,14 @@ Has a track record of increasing team morale and motivation through a holistic p
 > Theses posts get updated automatically via an action every two hours.
 
 <!-- blog starts -->
+- [Daily - Daily Rundown for 2027-01-01](https://thechels.uk/2027-01-01-daily-rundown) - 2027-01-01
 - [Film Review - 96 Minutes](https://thechels.uk/films) - 2027-01-01
 - [Film Review - The Hunchback, Soul of Paris](https://thechels.uk/films) - 2027-01-01
+- [Video - I typed the same message every day for six years](https://thechels.uk/video-i-typed-the-same-message-every-day-for-six-years-36675704) - 2027-01-01
 - [Daily - Daily Rundown for 2026-12-31](https://thechels.uk/2026-12-31-daily-rundown) - 2026-12-31
 - [Film Review - The Whisper Man](https://thechels.uk/films) - 2026-12-31
 - [Film Review - The Watchers](https://thechels.uk/films) - 2026-12-31
 - [Video - 23 feeds, 7 problems. Watch them go](https://thechels.uk/video-23-feeds-7-problems-watch-them-go-855865e7) - 2026-12-31
-- [Video - Don't unsubscribe from that podcast. Do this instead](https://thechels.uk/video-dont-unsubscribe-from-that-podcast-do-this-instead-ac3fde3d) - 2026-12-31
-- [Video - How does he always reply so fast?](https://thechels.uk/video-how-does-he-always-reply-so-fast-46ab3de6) - 2026-12-31
 <!-- blog ends -->
 
 ## Offers
