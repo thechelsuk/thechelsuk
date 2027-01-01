@@ -50,13 +50,13 @@ Has a track record of increasing team morale and motivation through a holistic p
 
 <!-- blog starts -->
 - [Daily - Daily Rundown for 2027-01-01](https://thechels.uk/2027-01-01-daily-rundown) - 2027-01-01
+- [Release - Privacy @ thechelsuk Version v1.1.2](https://thechels.uk/privacy-thechelsuk-release-c0f56338fd5b) - 2027-01-01
 - [Film Review - 96 Minutes](https://thechels.uk/films) - 2027-01-01
 - [Film Review - The Hunchback, Soul of Paris](https://thechels.uk/films) - 2027-01-01
+- [Video - Five messages, 27 characters](https://thechels.uk/video-five-messages-27-characters-6fbac4cd) - 2027-01-01
 - [Video - I typed the same message every day for six years](https://thechels.uk/video-i-typed-the-same-message-every-day-for-six-years-36675704) - 2027-01-01
-- [Daily - Daily Rundown for 2026-12-31](https://thechels.uk/2026-12-31-daily-rundown) - 2026-12-31
-- [Film Review - The Whisper Man](https://thechels.uk/films) - 2026-12-31
-- [Film Review - The Watchers](https://thechels.uk/films) - 2026-12-31
-- [Video - 23 feeds, 7 problems. Watch them go](https://thechels.uk/video-23-feeds-7-problems-watch-them-go-855865e7) - 2026-12-31
+- [Video - My sister asks me this every single week](https://thechels.uk/video-my-sister-asks-me-this-every-single-week-007a877e) - 2027-01-01
+- [Video - She organises a running club with four characters](https://thechels.uk/video-she-organises-a-running-club-with-four-characters-aa15cf4d) - 2027-01-01
 <!-- blog ends -->
 
 ## Offers
