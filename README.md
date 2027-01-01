@@ -29,6 +29,7 @@ Has a track record of increasing team morale and motivation through a holistic p
 - [NetNewsWire Themes - website](https://themes-nnw.thechels.uk)
 - [Opiuml - marketing site](https://opiuml.thechels.uk)
 - [OPML Man - marketing site](https://opmlman.thechels.uk)
+- [Privacy - app privacy policies](https://privacy.thechels.uk)
 - [Search - website](https://search.thechels.uk)
 - [SecOps - website](https://secops.thechels.uk)
 - [ShortKeys - marketing site](https://shortkeys.thechels.uk)
